@@ -1,3 +1,4 @@
+--Student DBMS mini project--
 CREATE TABLE Students (
 roll_no INT PRIMARY KEY,
 name VARCHAR(50),
